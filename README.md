@@ -103,7 +103,6 @@ BankManagement/
 ├── dist/
 │   └── BankManagement.jar
 ├── nbproject/
-├── screenshots/
 ├── build.xml
 ├── Build BankManagement.bat
 ├── Run BankManagement.bat
@@ -111,7 +110,53 @@ BankManagement/
 └── *.dat
 ```
 
-This project was developed for educational purposes and demonstrates the practical use of Java and object-oriented programming. It is not intended for production banking. The original application stores credentials in serialized files and contains hardcoded administrator credentials. Back up local data before updating the application, and do not publish real customer data, credentials or private `.dat` files in a public repository.
+This project was developed for educational purposes and demonstrates the practical use of Java and object-oriented programming. It is not intended for production banking. 
+
+##Starting Page:
+<img width="1130" height="748" alt="image" src="https://github.com/user-attachments/assets/d9cea1c2-401b-4841-9715-5fd1bf4039d1" />
+
+##User Panel:
+<img width="1131" height="748" alt="image" src="https://github.com/user-attachments/assets/b2de5e3b-745c-431e-a0a4-4cf0a5faa4d8" />
+
+##User Dashboard:
+<img width="1132" height="750" alt="image" src="https://github.com/user-attachments/assets/c6e41a7d-521d-4d69-8c15-9b8bba57ce2c" />
+
+##Profile and Security Page:
+<img width="1127" height="745" alt="image" src="https://github.com/user-attachments/assets/ab4af810-89d5-438e-b54d-80fc8bbb78b8" />
+
+##Profile
+<img width="1133" height="749" alt="image" src="https://github.com/user-attachments/assets/e360924d-4918-47e8-bd93-8c4696aeae42" />
+
+##Security Option
+<img width="1133" height="750" alt="image" src="https://github.com/user-attachments/assets/f263df70-21ec-4da1-a65e-8cd96e6cf99e" />
+
+##Transactions Option:
+<img width="1127" height="741" alt="image" src="https://github.com/user-attachments/assets/f0f11421-8838-4acf-9c63-6b761b7984ee" />
+
+##Summary List:
+<img width="1132" height="750" alt="image" src="https://github.com/user-attachments/assets/6cc648f7-e94b-44cc-b6d5-0502c7b5cf75" />
+
+##Interest Page:
+<img width="1132" height="742" alt="image" src="https://github.com/user-attachments/assets/72aff2b9-de7d-43d3-9fa7-3fa03667165d" />
+
+##Billing Page:
+<img width="1132" height="746" alt="image" src="https://github.com/user-attachments/assets/6e08d7b2-e170-4c92-ae58-41c270071f96" />
+
+##Billing Option:
+<img width="1138" height="740" alt="image" src="https://github.com/user-attachments/assets/0fed69d5-7e7c-4ca2-8112-1c52b832dee1" />
+
+##Loan Management Page:
+<img width="1132" height="737" alt="image" src="https://github.com/user-attachments/assets/36046ead-d6c8-4b25-9477-8518ea88d946" />
+
+##Fixed Deposit Management Page:
+<img width="1132" height="755" alt="image" src="https://github.com/user-attachments/assets/97fb343e-ce28-4305-a6db-1f21668c6138" />
+
+##Admin Dashboard:
+<img width="1125" height="749" alt="image" src="https://github.com/user-attachments/assets/f93ceff7-d52b-4c4b-8aac-986f7bd3ee7d" />
+
+
+
+
 
 ## Author
 
